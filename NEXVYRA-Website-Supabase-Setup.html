@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEXVYRA STUDIO | Digital Creative Agency</title>
+<meta name="claude:search" content="Website for NEXVYRA STUDIO, a digital creative agency. Visitors can read about its services, browse concept projects, see its process and prepare a project enquiry. Black and ivory editorial design with serif headings.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--k:#000;--i:#EDE6D8;--t:#8C857A;--l:rgba(140,133,122,.35);--s:'Cormorant Garamond',Georgia,serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--k);color:var(--i);font:300 16px/1.7 Jost,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--k);z-index:10}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:1px solid var(--i);outline-offset:4px}
+h1,h2,h3{font-family:var(--s);font-weight:400;line-height:1.05}
+h2{font-size:clamp(2.4rem,6vw,4.8rem)}h3{font-size:clamp(1.6rem,3vw,2.3rem)}
+.w{width:min(1200px,90%);margin:auto}
+section{padding:clamp(80px,12vw,160px) 0;border-top:1px solid var(--l)}
+.muted{color:var(--t)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--k);border-bottom:1px solid var(--l)}
+nav .w{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:500 1.35rem var(--s);letter-spacing:.24em}
+.links{display:flex;gap:32px;font-size:.95rem}
+.links a{background:linear-gradient(var(--i),var(--i)) left bottom/0 1px no-repeat;transition:background-size .4s}.links a:hover{background-size:100% 1px}
+.menu{display:none;background:none;border:0;color:var(--i)}
+.btn{display:inline-block;padding:14px 30px;border:1px solid var(--i);background:none;color:var(--i);font:400 .95rem Jost,sans-serif;cursor:pointer;transition:background .35s,color .35s}
+.btn:hover,.solid{background:var(--i);color:var(--k)}.solid:hover{background:none;color:var(--i)}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.hero{min-height:calc(100vh - 72px);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:32px;padding:60px 0}
+h1{font-size:clamp(2.8rem,6.6vw,6rem);margin-bottom:28px}
+h1 span{display:block;overflow:hidden}h1 b{display:block;font-weight:400;animation:up 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{transform:translateY(105%)}}
+.hero p{margin-bottom:36px;max-width:42ch}
+.stage{height:min(440px,80vw);perspective:900px;display:grid;place-items:center}
+.orb{width:min(320px,62vw);aspect-ratio:1;position:relative;transform-style:preserve-3d;animation:spin 24s linear infinite}
+.orb i{position:absolute;inset:0;border:1px solid var(--i);border-radius:50%;transform:rotateY(calc(var(--n)*22.5deg));opacity:.5}
+.orb em{position:absolute;inset:-12%;border:1px solid var(--t);border-radius:50%;transform:rotateX(76deg)}
+.orb s{position:absolute;inset:0;display:grid;place-items:center;text-decoration:none;font:500 5rem var(--s);animation:spin 24s linear infinite reverse}
+@keyframes spin{from{transform:rotateX(-14deg) rotateY(0)}to{transform:rotateX(-14deg) rotateY(360deg)}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,100px)}
+.ivory{background:var(--i);color:var(--k)}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:80px}.tri div{border-top:1px solid var(--k);padding-top:20px}
+.svc{border-bottom:1px solid var(--l)}
+.svc button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 0;background:none;border:0;color:var(--i);text-align:left;cursor:pointer}
+.svc h3{display:flex;align-items:center;gap:20px;transition:transform .4s}.svc button:hover h3{transform:translateX(12px)}
+.svc .body{display:grid;grid-template-rows:0fr;visibility:hidden;transition:.45s}.svc .body>div{overflow:hidden}
+.svc p{padding:0 0 28px 44px;max-width:60ch;color:var(--t)}
+.svc.on .body{grid-template-rows:1fr;visibility:visible}.svc .plus{transition:transform .4s;flex:none}.svc.on .plus{transform:rotate(45deg)}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:72px 40px;margin-top:72px}
+.work article:nth-child(even){margin-top:80px}
+.shot{aspect-ratio:4/5;border:1px solid var(--l);display:grid;place-items:center;overflow:hidden;margin-bottom:20px}
+.mock{transition:transform .8s cubic-bezier(.2,.8,.2,1)}article:hover .mock{transform:scale(1.06) translateY(-8px)}
+.screen{width:82%;aspect-ratio:4/3;background:var(--i);color:var(--k);padding:7%;border-top:16px solid var(--t);display:flex;flex-direction:column;justify-content:space-between;font-family:var(--s)}
+.screen strong,.phone strong,.card strong{font-weight:400;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1}
+.screen u{height:38%;background:var(--k);text-decoration:none}
+.phone{width:48%;aspect-ratio:9/18;border:1px solid var(--i);border-radius:30px;padding:24px 14px;display:flex;flex-direction:column;gap:12px;font-family:var(--s)}
+.phone u{flex:1;background:var(--t);border-radius:90px 90px 0 0}.phone u+u{flex:.3;background:var(--i);border-radius:0}
+.card{width:64%;aspect-ratio:7/4;display:grid;place-items:center;background:var(--i);color:var(--k);font-family:var(--s);transform:rotate(-8deg);box-shadow:24px 30px 0 var(--t)}
+.poster{width:64%;aspect-ratio:3/4;border:1px solid var(--i);padding:8%;display:flex;flex-direction:column;justify-content:space-between;font:400 clamp(2rem,4.5vw,3.8rem)/1 var(--s)}
+.poster u{width:70%;aspect-ratio:1;border-radius:50%;background:var(--i);align-self:center}
+ol{list-style:none;margin-top:64px}
+ol li{display:grid;grid-template-columns:80px 1fr 1.4fr;gap:20px;align-items:baseline;padding:32px 0;border-top:1px solid var(--l);transition:padding .4s}ol li:hover{padding-left:16px}
+ol li>span{font:400 1.5rem var(--s);color:var(--t)}
+label{display:block;margin-bottom:24px;font-size:.9rem}
+input,select,textarea{width:100%;background:var(--k);color:var(--i);border:0;border-bottom:1px solid var(--t);border-radius:0;padding:10px 0;font:300 16px Jost,sans-serif}
+input:focus,select:focus,textarea:focus{border-color:var(--i)}
+.err{display:block;color:var(--i);margin-top:6px}.err::before{content:"! "}
+.note{margin-top:20px;border:1px solid var(--t);padding:16px}
+.contact a.line{display:flex;gap:12px;align-items:center;padding:18px 0;border-bottom:1px solid var(--l)}
+footer{border-top:1px solid var(--l);padding:80px 0 40px}
+.big{font:400 clamp(2.4rem,9.5vw,8rem)/1 var(--s);letter-spacing:.06em;margin-bottom:24px}
+.rv{opacity:0;transform:translateY(24px);transition:1s}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.hero,.split,.tri,.work{grid-template-columns:1fr}.work article:nth-child(even){margin-top:0}ol li{grid-template-columns:48px 1fr}ol li p{grid-column:2}.menu{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--k);padding:24px 5%;flex-direction:column;border-bottom:1px solid var(--l)}.links.open{display:flex}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+.curtain{position:fixed;inset:0;z-index:20;background:var(--k);display:grid;place-items:center;font:500 1.6rem var(--s);letter-spacing:.4em;pointer-events:none;animation:lift 1.6s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes lift{0%,55%{clip-path:inset(0);visibility:visible}100%{clip-path:inset(0 0 100% 0);visibility:hidden}}
+.stage canvas{width:100%;height:100%;display:block}
+h2.rv{transform:none;transition:none}h2.rv.in{animation:wipe 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes wipe{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(40px)}to{opacity:1;clip-path:inset(-10% 0);transform:none}}
+section{position:relative;border-top:0}section::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--t);opacity:.5;transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.7,0,.2,1)}section.in::before{transform:none}
+@supports (animation-timeline:view()){.ivory{animation:open linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}
+@keyframes open{from{clip-path:inset(0 5%)}to{clip-path:inset(0)}}
+.shot{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .4s,border-color .4s}.shot:hover{border-color:var(--i)}
+.mock u{transition:transform .8s}article:hover .mock u{transform:translateY(-6px)}
+.cursor{position:fixed;left:0;top:0;z-index:30;width:34px;height:34px;border:1px solid var(--i);border-radius:50%;pointer-events:none;mix-blend-mode:difference;display:grid;place-items:center;font-size:.8rem;opacity:0;transition:width .3s,height .3s,opacity .3s,background .3s}
+.cursor.link{width:56px;height:56px}.cursor.view{width:84px;height:84px;background:var(--i);color:var(--k)}
+html.cur,html.cur a,html.cur button{cursor:none}
+.menu{width:44px;height:44px;cursor:pointer}.menu i{display:block;width:26px;height:1px;background:var(--i);margin:8px auto;transition:transform .35s}
+.menu[aria-expanded=true] i:first-child{transform:translateY(4.5px) rotate(45deg)}.menu[aria-expanded=true] i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+@media(max-width:800px){.links{display:flex;visibility:hidden;clip-path:inset(0 0 100% 0);transition:clip-path .5s,visibility .5s}.links.open{visibility:visible;clip-path:inset(0)}.links a{opacity:0;transform:translateY(-10px);transition:.4s}.links.open a{opacity:1;transform:none;transition-delay:calc(var(--d)*60ms + .15s)}}
+@media(prefers-reduced-motion:reduce){.curtain,.cursor{display:none}section::before{transform:none}.links a{transition-delay:0s!important}}
+</style>
+</head>
+<body>
+<div class="curtain" aria-hidden="true">NEXVYRA</div>
+<div id="root"><p style="padding:40px">NEXVYRA STUDIO</p></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide-react@0.383.0/dist/umd/lucide-react.min.js"></script>
+<script>
+const {useState,useEffect}=React, html=htm.bind(React.createElement);
+
+/* EDIT YOUR CONTACT DETAILS HERE */
+const CONFIG={whatsapp:'919566235938', /* India country code +91, digits only */ email:'nexvyrastudios@gmail.com'};
+const INSTA='https://instagram.com/nexvyrastudio';
+
+// Add your Supabase Project URL and Publishable Key below on your own PC.
+const SUPABASE_URL='https://pzuzckbcsxsrjeggwfoc.supabase.co/';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_V91kqr3qQgOpj-QSzKR7dQ___lm0ul6';
+const supabaseReady =
+  SUPABASE_URL.startsWith('https://') &&
+  SUPABASE_URL.includes('.supabase.co') &&
+  SUPABASE_PUBLISHABLE_KEY.startsWith('sb_publishable_');
+const supabaseClient = supabaseReady
+  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY)
+  : null;
+
+const Icon=({name,size=22})=>{const C=window.LucideReact&&window.LucideReact[name];return C?html`<${C} size=${size} strokeWidth=${1.2} aria-hidden="true"/>`:null};
+
+const SERVICES=[
+['Globe','Website Development','Fast, responsive websites built with clean code and shaped around your goals and content.'],
+['ShoppingBag','E-commerce Development','Online stores with clear product browsing and a smooth path from discovery to checkout.'],
+['LayoutGrid','UI/UX Design','Research-led flows and refined interfaces that feel intuitive on every screen.'],
+['Gem','Brand Identity','Logo, colour, typography and guidelines that give your brand one consistent voice.'],
+['PenTool','Graphic Design','Social creatives, campaign visuals and print pieces designed with care and restraint.'],
+['Film','Video Editing','Story-driven edits with considered pacing, sound and colour for social and brand films.']];
+
+const WORK=[
+['Maison Edit','E-commerce','An online store direction for a fashion label.',html`<div class="mock screen"><strong>The quiet collection</strong><u></u></div>`],
+['Still Ritual','UI/UX design','A mobile booking app for a wellness space.',html`<div class="mock phone"><strong>Breathe.</strong><u></u><u></u></div>`],
+['Aurum House','Brand identity','An identity system for a hospitality brand.',html`<div class="mock card"><strong>Aurum</strong></div>`],
+['Form & Light','Graphic design','A poster series for a design exhibition.',html`<div class="mock poster">Form<u></u>Light</div>`]];
+
+const STEPS=[['Discover','We learn about your business, audience and goals.'],['Strategy','We define scope, structure and creative direction.'],['Design','We shape the visual language and interfaces, refined with your feedback.'],['Development','We build responsively and test across devices.'],['Delivery','We launch, hand over and make sure you know what you have.']];
+
+const LINKS=[['about','About'],['services','Services'],['work','Work'],['process','Process'],['contact','Contact']];
+
+const still=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function Voxels(){const ref=React.useRef();
+useEffect(()=>{const c=ref.current,g=c.getContext('2d'),calm=still();
+const rows=['10001','11001','11001','10101','10011','10011','10001'],V=[];
+rows.forEach((r,y)=>[...r].forEach((v,x)=>{if(v==='1')for(let z=0;z<2;z++)V.push([x-2,y-3,z-.5])}));
+const F=[[[0,0,1],[[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]]],[[0,0,-1],[[1,-1,-1],[-1,-1,-1],[-1,1,-1],[1,1,-1]]],[[1,0,0],[[1,-1,1],[1,-1,-1],[1,1,-1],[1,1,1]]],[[-1,0,0],[[-1,-1,-1],[-1,-1,1],[-1,1,1],[-1,1,-1]]],[[0,-1,0],[[-1,-1,-1],[1,-1,-1],[1,-1,1],[-1,-1,1]]],[[0,1,0],[[-1,1,1],[1,1,1],[1,1,-1],[-1,1,-1]]]];
+let raf=0,seen=true,mx=0,W=0,H=0,t0=null;
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)};
+const draw=now=>{if(t0===null)t0=now;const t=(now-t0)/1000,a=calm?-.55:Math.sin(t*.45)*.6+mx,b=-.38,u=Math.min(W/8,H/9.5);
+const rot=([x,y,z])=>{const X=x*Math.cos(a)+z*Math.sin(a),Z=z*Math.cos(a)-x*Math.sin(a);return[X,y*Math.cos(b)-Z*Math.sin(b),y*Math.sin(b)+Z*Math.cos(b)]};
+const out=[];V.forEach((v,i)=>{const p=calm?1:Math.max(0,Math.min(1,(t-1-i*.025)/1.1)),k=Math.pow(1-p,3);if(!p)return;
+const o=[v[0]+Math.sin(i*7)*k*5,v[1]+Math.cos(i*3)*k*5+(calm?0:Math.sin(t*1.4+i*.5)*.05),v[2]+k*6];
+F.forEach(([n,q],j)=>{if(rot(n)[2]<=0)return;const P=q.map(s=>rot([o[0]+s[0]*.44,o[1]+s[1]*.44,o[2]+s[2]*.44]));out.push([P.reduce((m,s)=>m+s[2],0),P,j<2?'#EDE6D8':j<4?'#8C857A':'#BDB6A9',p])})});
+out.sort((m,n)=>m[0]-n[0]);g.clearRect(0,0,W,H);g.strokeStyle='#000';
+out.forEach(([,P,col,p])=>{g.globalAlpha=p;g.fillStyle=col;g.beginPath();P.forEach(s=>{const f=14/(14-s[2]);g.lineTo(W/2+s[0]*u*f,H/2+s[1]*u*f)});g.closePath();g.fill();g.stroke()})};
+const loop=now=>{draw(now);raf=requestAnimationFrame(loop)};
+const run=()=>{cancelAnimationFrame(raf);if(!calm&&seen&&!document.hidden)raf=requestAnimationFrame(loop)};
+const resize=()=>{size();if(calm)draw(0)};
+const move=e=>{if(e.pointerType==='mouse')mx=(e.clientX/innerWidth-.5)*.5};
+const io=new IntersectionObserver(([e])=>{seen=e.isIntersecting;run()});
+resize();io.observe(c);addEventListener('resize',resize);addEventListener('pointermove',move);document.addEventListener('visibilitychange',run);
+return()=>{cancelAnimationFrame(raf);io.disconnect();removeEventListener('resize',resize);removeEventListener('pointermove',move);document.removeEventListener('visibilitychange',run)}},[]);
+return html`<div class="stage" aria-hidden="true"><canvas ref=${ref}></canvas></div>`}
+
+function Cursor(){const ref=React.useRef();
+useEffect(()=>{if(!matchMedia('(hover: hover) and (pointer: fine)').matches||still())return;
+const el=ref.current;let x=0,y=0,cx=0,cy=0,raf=0,shot=null;
+const tick=()=>{cx+=(x-cx)*.22;cy+=(y-cy)*.22;el.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;raf=Math.abs(x-cx)+Math.abs(y-cy)>.3?requestAnimationFrame(tick):0};
+const flat=()=>{if(shot){shot.style.removeProperty('--rx');shot.style.removeProperty('--ry');shot=null}};
+const move=e=>{x=e.clientX;y=e.clientY;const q=s=>e.target.closest(s),s=q('.shot'),field=q('input,select,textarea');
+document.documentElement.classList.add('cur');el.style.opacity=field?0:1;
+el.className='cursor'+(s?' view':q('a,button')?' link':'');el.textContent=s?'View':'';
+if(s!==shot)flat();if(s){shot=s;const r=s.getBoundingClientRect();s.style.setProperty('--ry',((x-r.left)/r.width-.5)*8+'deg');s.style.setProperty('--rx',(.5-(y-r.top)/r.height)*8+'deg')}
+if(!raf)raf=requestAnimationFrame(tick)};
+const leave=()=>{el.style.opacity=0;flat()};
+addEventListener('pointermove',move);document.documentElement.addEventListener('pointerleave',leave);
+return()=>{cancelAnimationFrame(raf);removeEventListener('pointermove',move);document.documentElement.removeEventListener('pointerleave',leave)}},[]);
+return html`<div ref=${ref} class="cursor" aria-hidden="true"></div>`}
+
+function Nav(){const [open,setOpen]=useState(false);return html`<nav aria-label="Main"><div class="w">
+<a class="logo" href="#home">NEXVYRA</a>
+<div class=${'links'+(open?' open':'')}>${LINKS.map(([id,n])=>html`<a key=${id} href=${'#'+id} style=${{'--d':LINKS.findIndex(l=>l[0]===id)}} onClick=${()=>setOpen(false)}>${n}</a>`)}</div>
+<button class="menu" aria-label="Menu" aria-expanded=${open} onClick=${()=>setOpen(!open)}><i></i><i></i></button></div></nav>`}
+
+function Services(){const [on,setOn]=useState(0);return html`<section id="services"><div class="w"><h2 class="rv" style=${{marginBottom:56}}>What we do</h2><div class="rv">
+${SERVICES.map(([ic,n,d],i)=>html`<div key=${n} class=${'svc'+(on===i?' on':'')}><button aria-expanded=${on===i} onClick=${()=>setOn(on===i?-1:i)}><h3><${Icon} name=${ic}/>${n}</h3><span class="plus"><${Icon} name="Plus"/></span></button><div class="body"><div><p>${d}</p></div></div></div>`)}</div></div></section>`}
+
+function Contact(){
+const empty={name:'',email:'',company:'',service:'',details:''};
+const [f,setF]=useState(empty),[e,setE]=useState({}),[msg,setMsg]=useState('');
+const set=ev=>{setF({...f,[ev.target.name]:ev.target.value});setE({...e,[ev.target.name]:''});setMsg('')};
+const text=()=>`Project enquiry\nName: ${f.name}\nEmail: ${f.email}\nCompany: ${f.company||'-'}\nService: ${f.service}\n\n${f.details}`;
+const send=async ev=>{ev.preventDefault();const x={};
+if(f.name.trim().length<2)x.name='Enter your full name.';
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email.trim()))x.email='Enter a valid email address.';
+if(!f.service)x.service='Choose a service.';
+if(f.details.trim().length<20)x.details='Describe your project in at least 20 characters.';
+setE(x);if(Object.keys(x).length){ev.target.elements[Object.keys(x)[0]].focus();return}
+if(!supabaseClient){setMsg('Supabase is not configured yet. Add your Project URL and Publishable Key in the configuration section of this file.');return}
+setMsg('Sending your enquiry...');
+const {error}=await supabaseClient.from('enquiries').insert([{
+  name:f.name.trim(),
+  email:f.email.trim(),
+  company:f.company.trim()||null,
+  service:f.service,
+  message:f.details.trim()
+}]);
+if(error){console.error('Supabase enquiry error:',error);setMsg('Sorry, your enquiry could not be submitted. Please try again or contact us by WhatsApp or email.');return}
+setMsg('Thank you! Your enquiry has been submitted successfully.');
+setF(empty);
+};
+const field=(name,label,el)=>html`<label>${label}${el}${e[name]&&html`<span class="err" role="alert">${e[name]}</span>`}</label>`;
+const p=n=>({name:n,value:f[n],onChange:set,'aria-invalid':!!e[n]});
+return html`<section id="contact" class="contact"><div class="w split"><div><h2>Start a project</h2><p class="muted" style=${{margin:'24px 0 40px'}}>Tell us what you have in mind.</p>
+${CONFIG.whatsapp?html`<a class="line" href=${'https://wa.me/'+CONFIG.whatsapp} target="_blank" rel="noopener"><${Icon} name="MessageCircle"/>Chat on WhatsApp</a>`:html`<div class="line muted" style=${{padding:'18px 0'}}>WhatsApp: [your number]</div>`}
+<a class="line" href=${'mailto:'+CONFIG.email}><${Icon} name="Mail"/>${CONFIG.email}</a>
+<a class="line" href=${INSTA} target="_blank" rel="noopener"><${Icon} name="Instagram"/>@nexvyrastudio</a></div>
+<form noValidate onSubmit=${send}>
+${field('name','Full name',html`<input ...${p('name')} autoComplete="name"/>`)}
+${field('email','Email address',html`<input type="email" ...${p('email')} autoComplete="email"/>`)}
+${field('company','Company name (optional)',html`<input ...${p('company')} autoComplete="organization"/>`)}
+${field('service','Required service',html`<select ...${p('service')}><option value="">Select a service</option>${SERVICES.map(s=>html`<option key=${s[1]}>${s[1]}</option>`)}</select>`)}
+${field('details','Project details',html`<textarea rows="4" ...${p('details')}></textarea>`)}
+<div class="row"><button class="btn solid" value="whatsapp">Send on WhatsApp</button><button class="btn" value="email">Send by email</button></div>
+${msg&&html`<p class="note" role="status">${msg}</p>`}</form></div></section>`}
+
+function App(){
+useEffect(()=>{const o=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv,section').forEach(n=>o.observe(n));return()=>o.disconnect()},[]);
+return html`<div><${Cursor}/><${Nav}/><main>
+<header id="home" class="w hero"><div><h1>${['We create digital','experiences that','matter.'].map((l,i)=>html`<span key=${l}><b style=${{animationDelay:(1+i*.15)+'s'}}>${l.toUpperCase()} </b></span>`)}</h1>
+<p>Thoughtfully designed. Professionally developed. Made to stand apart.</p>
+<div class="row"><a class="btn solid" href="#work">Explore Our Work</a><a class="btn" href="#contact">Start a Project</a></div></div>
+<${Voxels}/></header>
+
+<section id="about" class="ivory"><div class="w"><div class="split rv"><h2>A creative studio for the digital age.</h2><div><p>NEXVYRA STUDIO is a digital creative agency bringing design and development together for brands in India and worldwide.</p><p style=${{marginTop:20}}>We begin by listening, then remove what is unnecessary until each detail has a purpose.</p></div></div>
+<div class="tri rv">${[['Approach','Strategy first. Design and code follow from your goals.'],['Vision','Digital work that feels considered and stays useful.'],['Quality','Care in typography, performance, accessibility and finish.']].map(([a,b])=>html`<div key=${a}><h3>${a}</h3><p>${b}</p></div>`)}</div></div></section>
+
+<${Services}/>
+
+<section id="work"><div class="w"><h2 class="rv">Selected concepts</h2><p class="muted" style=${{marginTop:16}}>Self-initiated concept projects showing our design direction. They are not client work.</p>
+<div class="work">${WORK.map(([n,c,d,m])=>html`<article class="rv" key=${n}><div class="shot">${m}</div><h3>${n}</h3><p>Concept project: ${c}</p><p class="muted">${d}</p></article>`)}</div></div></section>
+
+<section id="process"><div class="w"><h2 class="rv">Our process</h2><ol>${STEPS.map(([n,d],i)=>html`<li class="rv" key=${n}><span>${i+1}</span><h3>${n}</h3><p class="muted">${d}</p></li>`)}</ol></div></section>
+<${Contact}/></main>
+<footer><div class="w"><div class="big">NEXVYRA STUDIO</div><p>Digital Experiences, Designed Better.</p><div class="row" style=${{justifyContent:'space-between',marginTop:40}}><a href=${INSTA} target="_blank" rel="noopener">Instagram: @nexvyrastudio</a><a href="#home">Back to top</a></div></div></footer></div>`}
+
+ReactDOM.createRoot(document.getElementById('root')).render(html`<${App}/>`);
+</script>
+</body>
+</html>
